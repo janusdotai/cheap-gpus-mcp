@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "com.cheap-gpus/cheap-gpus",
+  "title": "Cheap GPUs",
+  "description": "Live GPU rental prices, LLM inference prices, and market-implied GPU price forecasts.",
+  "version": "1.0.0",
+  "websiteUrl": "https://cheap-gpus.com",
+  "repository": {
+    "url": "https://github.com/janusdotai/cheap-gpus-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://cheap-gpus.com/mcp"
+    }
+  ]
+}
